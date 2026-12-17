@@ -1,10 +1,12 @@
-LSDOS631N for TRS-80 Model II
+LSDOS631O for TRS-80 Model II
 =============================
 
-TRS-80 LS-DOS 6.3.1 Level M for Model II with harddisk support and autoboot. Source files with bug fixes and date support up to 2079
+TRS-80 LS-DOS 6.3.1 Level O for Model II with harddisk support and autoboot. Source files with bug fixes and date support up to 2079
 ------------------------------------------------------------------------------------------------
 
-This repository contains the source files to build a working version of LS-DOS 6.3.1 Level N for Model II.
+This repository contains the source files to build a working version of LS-DOS 6.3.1 Level O for Model II. This 
+Level O contains all the patches as described, plus the code to make a harddisk bootable version for Model II 
+and Model 4. 
 
 This version is based on the official LS-DOS 6.3.1 Level-1A for Model II, with all patches issued for
 the Model 4 version up to Level-1L. I applied 2 additional patches to fix some bugs in the Keyboard and
