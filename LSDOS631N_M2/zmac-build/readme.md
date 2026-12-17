@@ -1,7 +1,7 @@
 Building LS-DOS with zmac
 =========================
 
-This directory contains the files needed to build LS-DOS 6.3.1 level N
+This directory contains the files needed to build LS-DOS 6.3.1 level O
 for the Model II (and the Model 4) from the sources in `../lsdos631` with
 [zmac](https://github.com/gp48k/zmac) (George Phillips) on the host,
 instead of MRAS inside trs80gp. It makes:
